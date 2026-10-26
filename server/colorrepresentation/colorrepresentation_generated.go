@@ -28,9 +28,9 @@
 package colorrepresentation
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpColorRepresentationManagerV1Interface *server.Interface

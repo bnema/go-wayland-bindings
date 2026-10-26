@@ -25,10 +25,10 @@
 package xdgtopleveldrag
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ToplevelDragManagerV1Interface *server.Interface

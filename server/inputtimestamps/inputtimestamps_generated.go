@@ -25,9 +25,9 @@
 package inputtimestamps
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpInputTimestampsManagerV1Interface *server.Interface

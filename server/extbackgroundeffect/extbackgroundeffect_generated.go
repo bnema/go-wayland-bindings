@@ -28,9 +28,9 @@
 package extbackgroundeffect
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ExtBackgroundEffectManagerV1Interface *server.Interface

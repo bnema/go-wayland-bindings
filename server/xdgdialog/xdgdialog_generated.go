@@ -25,9 +25,9 @@
 package xdgdialog
 
 import (
-	"fmt"
 	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WmDialogV1Interface *server.Interface

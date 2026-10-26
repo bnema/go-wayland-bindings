@@ -27,9 +27,9 @@
 package pointergestures
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpPointerGesturesV1Interface *server.Interface

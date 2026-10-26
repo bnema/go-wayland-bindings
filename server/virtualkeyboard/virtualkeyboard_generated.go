@@ -28,9 +28,9 @@
 package virtualkeyboard
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpVirtualKeyboardV1Interface *server.Interface

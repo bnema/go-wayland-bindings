@@ -25,9 +25,9 @@
 package singlepixelbuffer
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpSinglePixelBufferManagerV1Interface *server.Interface

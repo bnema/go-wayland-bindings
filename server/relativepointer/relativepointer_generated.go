@@ -26,9 +26,9 @@
 package relativepointer
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpRelativePointerManagerV1Interface *server.Interface

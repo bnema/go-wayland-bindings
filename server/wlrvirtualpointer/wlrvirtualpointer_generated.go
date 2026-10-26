@@ -25,9 +25,9 @@
 package wlrvirtualpointer
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwlrVirtualPointerV1Interface *server.Interface

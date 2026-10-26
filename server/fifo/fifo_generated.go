@@ -25,9 +25,9 @@
 package fifo
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpFifoManagerV1Interface *server.Interface

@@ -30,8 +30,8 @@
 package extforeigntoplevellist
 
 import (
-	"fmt"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 	"runtime"
 )
 

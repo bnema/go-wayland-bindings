@@ -25,9 +25,9 @@
 package xdgtopleveltag
 
 import (
-	"fmt"
 	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ToplevelTagManagerV1Interface *server.Interface

@@ -27,9 +27,9 @@
 package fullscreenshell
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpFullscreenShellV1Interface *server.Interface

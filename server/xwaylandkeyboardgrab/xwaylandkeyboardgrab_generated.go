@@ -25,9 +25,9 @@
 package xwaylandkeyboardgrab
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpXwaylandKeyboardGrabManagerV1Interface *server.Interface

@@ -27,8 +27,8 @@
 package wlroutputmanagement
 
 import (
-	"fmt"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 	"runtime"
 )
 

@@ -25,9 +25,9 @@
 package keyboardshortcutsinhibit
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpKeyboardShortcutsInhibitManagerV1Interface *server.Interface

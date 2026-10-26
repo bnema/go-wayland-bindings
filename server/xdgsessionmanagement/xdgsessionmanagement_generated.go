@@ -27,9 +27,9 @@
 package xdgsessionmanagement
 
 import (
-	"fmt"
 	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 	"runtime"
 )
 

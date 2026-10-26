@@ -25,8 +25,8 @@
 package securitycontext
 
 import (
-	"fmt"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpSecurityContextManagerV1Interface *server.Interface

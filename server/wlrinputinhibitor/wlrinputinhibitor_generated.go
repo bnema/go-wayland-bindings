@@ -27,8 +27,8 @@
 package wlrinputinhibitor
 
 import (
-	"fmt"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwlrInputInhibitManagerV1Interface *server.Interface

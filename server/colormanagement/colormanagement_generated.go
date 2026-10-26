@@ -30,9 +30,9 @@
 package colormanagement
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 	"runtime"
 )
 

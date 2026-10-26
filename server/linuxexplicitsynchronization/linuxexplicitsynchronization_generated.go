@@ -27,9 +27,9 @@
 package linuxexplicitsynchronization
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwpLinuxExplicitSynchronizationV1Interface *server.Interface

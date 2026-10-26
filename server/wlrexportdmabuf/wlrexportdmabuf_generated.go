@@ -25,9 +25,9 @@
 package wlrexportdmabuf
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var ZwlrExportDmabufManagerV1Interface *server.Interface

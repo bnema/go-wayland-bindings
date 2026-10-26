@@ -25,9 +25,9 @@
 package committiming
 
 import (
-	"fmt"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpCommitTimingManagerV1Interface *server.Interface

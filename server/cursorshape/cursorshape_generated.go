@@ -24,10 +24,10 @@
 package cursorshape
 
 import (
-	"fmt"
 	tablet "bnema.dev/go-wayland-bindings/server/tablet"
 	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
+	"fmt"
 )
 
 var WpCursorShapeManagerV1Interface *server.Interface
