@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 const customXML = `<?xml version="1.0" encoding="UTF-8"?>
@@ -33,8 +33,8 @@ func writeXML(t *testing.T, body string) string {
 
 func TestCustomResolvesFromManifest(t *testing.T) {
 	for side, want := range map[string]string{
-		"client": `"github.com/bnema/go-wayland-bindings/client/wayland"`,
-		"server": `wayland "github.com/bnema/go-wayland-bindings/server/wayland"`,
+		"client": `"bnema.dev/go-wayland-bindings/client/wayland"`,
+		"server": `wayland "bnema.dev/go-wayland-bindings/server/wayland"`,
 	} {
 		t.Run(side, func(t *testing.T) {
 			out := filepath.Join(t.TempDir(), "x", "out.go")

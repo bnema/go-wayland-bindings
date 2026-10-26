@@ -15,13 +15,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bnema/go-wayland-bindings/client/fractionalscale"
-	"github.com/bnema/go-wayland-bindings/client/linuxdmabuf"
-	drmsyncobj "github.com/bnema/go-wayland-bindings/client/linuxdrmsyncobj"
-	"github.com/bnema/go-wayland-bindings/client/viewporter"
-	"github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/go-wayland-bindings/client/xdgshell"
-	"github.com/bnema/wlturbo"
+	"bnema.dev/go-wayland-bindings/client/fractionalscale"
+	"bnema.dev/go-wayland-bindings/client/linuxdmabuf"
+	drmsyncobj "bnema.dev/go-wayland-bindings/client/linuxdrmsyncobj"
+	"bnema.dev/go-wayland-bindings/client/viewporter"
+	"bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/go-wayland-bindings/client/xdgshell"
+	"bnema.dev/wlturbo"
 	"golang.org/x/sys/unix"
 )
 

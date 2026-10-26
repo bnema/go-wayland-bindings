@@ -30,7 +30,7 @@ package wayland
 
 import (
 	"fmt"
-	"github.com/bnema/purego-libwayland/server"
+	"bnema.dev/purego-libwayland/server"
 	"runtime"
 )
 

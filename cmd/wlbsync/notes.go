@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // notes is the difference between the vendored spec and a new tree.

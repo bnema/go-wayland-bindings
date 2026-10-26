@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // fakeFetcher serves source trees from memory; no network or git.

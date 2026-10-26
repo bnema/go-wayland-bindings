@@ -26,7 +26,7 @@ package exttransientseat
 
 import (
 	"fmt"
-	"github.com/bnema/purego-libwayland/server"
+	"bnema.dev/purego-libwayland/server"
 )
 
 var ExtTransientSeatManagerV1Interface *server.Interface

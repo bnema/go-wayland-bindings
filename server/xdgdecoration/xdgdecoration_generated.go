@@ -26,8 +26,8 @@ package xdgdecoration
 
 import (
 	"fmt"
-	xdgshell "github.com/bnema/go-wayland-bindings/server/xdgshell"
-	"github.com/bnema/purego-libwayland/server"
+	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
+	"bnema.dev/purego-libwayland/server"
 )
 
 var ZxdgDecorationManagerV1Interface *server.Interface

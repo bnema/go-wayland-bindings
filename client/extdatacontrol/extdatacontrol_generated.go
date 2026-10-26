@@ -33,8 +33,8 @@ package extdatacontrol
 import (
 	"sync"
 
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ERROR_USED_SOURCE is the error used_source value.

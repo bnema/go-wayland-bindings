@@ -8,9 +8,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/client/extsessionlock"
-	"github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo"
+	"bnema.dev/go-wayland-bindings/client/extsessionlock"
+	"bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo"
 )
 
 // These tests use ordinary generated proxies and the production transport on a

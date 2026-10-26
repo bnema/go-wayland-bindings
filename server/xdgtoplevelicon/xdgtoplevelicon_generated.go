@@ -27,9 +27,9 @@ package xdgtoplevelicon
 
 import (
 	"fmt"
-	wayland "github.com/bnema/go-wayland-bindings/server/wayland"
-	xdgshell "github.com/bnema/go-wayland-bindings/server/xdgshell"
-	"github.com/bnema/purego-libwayland/server"
+	wayland "bnema.dev/go-wayland-bindings/server/wayland"
+	xdgshell "bnema.dev/go-wayland-bindings/server/xdgshell"
+	"bnema.dev/purego-libwayland/server"
 )
 
 var ToplevelIconManagerV1Interface *server.Interface

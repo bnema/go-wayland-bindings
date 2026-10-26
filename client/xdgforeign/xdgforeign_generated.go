@@ -29,8 +29,8 @@ package xdgforeign
 import (
 	"sync"
 
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ZXDG_EXPORTER_V2_ERROR_INVALID_SURFACE is the error invalid_surface value.

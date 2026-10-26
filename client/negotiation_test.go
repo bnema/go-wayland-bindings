@@ -7,8 +7,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/client/xdgshell"
-	"github.com/bnema/wlturbo"
+	"bnema.dev/go-wayland-bindings/client/xdgshell"
+	"bnema.dev/wlturbo"
 )
 
 func TestAnnouncedVersionNegotiation(t *testing.T) {

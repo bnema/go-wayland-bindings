@@ -29,8 +29,8 @@ package xdgdecoration
 import (
 	"sync"
 
-	cross_xdg_toplevel "github.com/bnema/go-wayland-bindings/client/xdgshell"
-	"github.com/bnema/wlturbo/wl"
+	cross_xdg_toplevel "bnema.dev/go-wayland-bindings/client/xdgshell"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ERROR_UNCONFIGURED_BUFFER is the error unconfigured_buffer value.

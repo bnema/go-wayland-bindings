@@ -27,8 +27,8 @@
 package xdgsystembell
 
 import (
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // XdgSystemBellInterface is the protocol interface name.

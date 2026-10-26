@@ -30,8 +30,8 @@
 package linuxdrmsyncobj
 
 import (
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ERROR_SURFACE_EXISTS is the error surface_exists value.

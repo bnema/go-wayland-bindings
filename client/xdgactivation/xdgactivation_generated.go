@@ -30,9 +30,9 @@ package xdgactivation
 import (
 	"sync"
 
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ERROR_ALREADY_USED is the error already_used value.

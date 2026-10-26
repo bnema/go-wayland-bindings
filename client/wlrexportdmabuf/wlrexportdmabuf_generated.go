@@ -29,8 +29,8 @@ package wlrexportdmabuf
 import (
 	"sync"
 
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // FLAGS_TRANSIENT is the flags transient value.

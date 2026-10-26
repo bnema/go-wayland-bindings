@@ -27,9 +27,9 @@
 package wlrvirtualpointer
 
 import (
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
-	"github.com/bnema/wlturbo/wl"
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
+	"bnema.dev/wlturbo/wl"
 )
 
 // ERROR_INVALID_AXIS is the error invalid_axis value.
