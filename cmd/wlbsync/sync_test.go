@@ -775,7 +775,7 @@ func TestSourceTable(t *testing.T) {
 		"wayland-protocols":        "https://gitlab.freedesktop.org/wayland/wayland-protocols.git",
 		"wlr-protocols":            "https://gitlab.freedesktop.org/wlroots/wlr-protocols.git",
 		"wlroots":                  "https://gitlab.freedesktop.org/wlroots/wlroots.git",
-		"plasma-wayland-protocols": "https://invent.kde.org/libraries/plasma-wayland-protocols.git",
+		"plasma-wayland-protocols": "https://github.com/KDE/plasma-wayland-protocols.git",
 	}
 	for id, url := range urls {
 		if got[id].URL != url {

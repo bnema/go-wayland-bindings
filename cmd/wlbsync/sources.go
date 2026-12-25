@@ -134,7 +134,7 @@ func defaultSources() []upstream {
 		},
 		{
 			ID:    "plasma-wayland-protocols",
-			URL:   "https://invent.kde.org/libraries/plasma-wayland-protocols.git",
+			URL:   "https://github.com/KDE/plasma-wayland-protocols.git",
 			Kind:  PinTag,
 			TagRe: tagVThreePart,
 			Match: exactly(Unstable, "src/protocols/server-decoration.xml"),

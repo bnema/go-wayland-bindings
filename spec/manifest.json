@@ -2,7 +2,7 @@
   "sources": [
     {
       "id": "plasma-wayland-protocols",
-      "url": "https://invent.kde.org/libraries/plasma-wayland-protocols.git",
+      "url": "https://github.com/KDE/plasma-wayland-protocols.git",
       "ref": "v1.23.0",
       "commit": "c5ac4db818f4a575a6ccfe0065b73ecfaba6e93e"
     },
