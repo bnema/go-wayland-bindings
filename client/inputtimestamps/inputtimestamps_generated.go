@@ -29,10 +29,10 @@ package inputtimestamps
 import (
 	"sync"
 
+	cross_wl_keyboard "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_pointer "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_touch "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_keyboard "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_pointer "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_touch "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // InputTimestampsManagerInterface is the protocol interface name.

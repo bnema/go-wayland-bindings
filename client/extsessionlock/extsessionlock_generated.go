@@ -28,9 +28,9 @@ package extsessionlock
 import (
 	"sync"
 
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // ERROR_INVALID_DESTROY is the error invalid_destroy value.

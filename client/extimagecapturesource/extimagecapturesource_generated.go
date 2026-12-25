@@ -28,9 +28,9 @@
 package extimagecapturesource
 
 import (
+	cross_ext_foreign_toplevel_handle_v1 "bnema.dev/go-wayland-bindings/client/extforeigntoplevellist"
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_ext_foreign_toplevel_handle_v1 "github.com/bnema/go-wayland-bindings/client/extforeigntoplevellist"
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // ExtImageCaptureSourceInterface is the protocol interface name.

@@ -27,9 +27,9 @@
 package xwaylandkeyboardgrab
 
 import (
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // XwaylandKeyboardGrabManagerInterface is the protocol interface name.

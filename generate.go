@@ -1,4 +1,4 @@
-// Package bindings is the root of github.com/bnema/go-wayland-bindings, Go
+// Package bindings is the root of bnema.dev/go-wayland-bindings, Go
 // bindings for the Wayland protocols vendored in spec/.
 //
 // Client bindings live in client/<pkg> and server bindings in server/<pkg>.

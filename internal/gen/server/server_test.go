@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 func TestUntypedNewIDEvent(t *testing.T) {

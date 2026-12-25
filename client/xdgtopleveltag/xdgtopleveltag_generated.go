@@ -27,8 +27,8 @@
 package xdgtopleveltag
 
 import (
+	cross_xdg_toplevel "bnema.dev/go-wayland-bindings/client/xdgshell"
 	"bnema.dev/wlturbo/wl"
-	cross_xdg_toplevel "github.com/bnema/go-wayland-bindings/client/xdgshell"
 )
 
 // XdgToplevelTagManagerInterface is the protocol interface name.

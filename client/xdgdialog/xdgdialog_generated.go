@@ -27,8 +27,8 @@
 package xdgdialog
 
 import (
+	cross_xdg_toplevel "bnema.dev/go-wayland-bindings/client/xdgshell"
 	"bnema.dev/wlturbo/wl"
-	cross_xdg_toplevel "github.com/bnema/go-wayland-bindings/client/xdgshell"
 )
 
 // ERROR_ALREADY_USED is the error already_used value.

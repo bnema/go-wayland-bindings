@@ -18,8 +18,8 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/bnema/go-wayland-bindings/internal/gen/genutil"
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/internal/gen/genutil"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // TransportImport is the import path generated bindings use for the Wayland

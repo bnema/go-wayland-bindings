@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/client/xdgshell"
+	"bnema.dev/go-wayland-bindings/client/xdgshell"
 	"bnema.dev/wlturbo"
 )
 

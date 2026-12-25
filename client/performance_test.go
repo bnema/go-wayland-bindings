@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bnema/go-wayland-bindings/client/cursorshape"
-	"github.com/bnema/go-wayland-bindings/client/fractionalscale"
-	"github.com/bnema/go-wayland-bindings/client/viewporter"
-	"github.com/bnema/go-wayland-bindings/client/wayland"
+	"bnema.dev/go-wayland-bindings/client/cursorshape"
+	"bnema.dev/go-wayland-bindings/client/fractionalscale"
+	"bnema.dev/go-wayland-bindings/client/viewporter"
+	"bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo"
 	"golang.org/x/sys/unix"
 )

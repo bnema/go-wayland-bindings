@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bnema/go-wayland-bindings/client/wayland"
+	"bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo"
 	"golang.org/x/sys/unix"
 )

@@ -26,9 +26,9 @@
 package wlrscreencopy
 
 import (
+	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
 	"fmt"
-	wayland "github.com/bnema/go-wayland-bindings/server/wayland"
 )
 
 var ZwlrScreencopyManagerV1Interface *server.Interface

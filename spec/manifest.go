@@ -11,7 +11,7 @@ import (
 )
 
 // ModulePath is the import path prefix of the generated bindings.
-const ModulePath = "github.com/bnema/go-wayland-bindings"
+const ModulePath = "bnema.dev/go-wayland-bindings"
 
 //go:embed manifest.json xml
 var files embed.FS

@@ -26,10 +26,10 @@
 package extimagecapturesource
 
 import (
+	extforeigntoplevellist "bnema.dev/go-wayland-bindings/server/extforeigntoplevellist"
+	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
 	"fmt"
-	extforeigntoplevellist "github.com/bnema/go-wayland-bindings/server/extforeigntoplevellist"
-	wayland "github.com/bnema/go-wayland-bindings/server/wayland"
 )
 
 var ExtImageCaptureSourceV1Interface *server.Interface

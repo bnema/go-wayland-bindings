@@ -32,9 +32,9 @@ package extbackgroundeffect
 import (
 	"sync"
 
+	cross_wl_region "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_region "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // ERROR_BACKGROUND_EFFECT_EXISTS is the error background_effect_exists value.

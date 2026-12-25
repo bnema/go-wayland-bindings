@@ -13,7 +13,7 @@ Everything builds with `CGO_ENABLED=0`.
 ## Install
 
 ```sh
-go get github.com/bnema/go-wayland-bindings@latest
+go get bnema.dev/go-wayland-bindings@latest
 ```
 
 ## Usage
@@ -24,7 +24,7 @@ Client (the runtime lives in `bnema.dev/wlturbo`):
 import (
 	"bnema.dev/wlturbo/wl"
 
-	"github.com/bnema/go-wayland-bindings/client/wayland"
+	"bnema.dev/go-wayland-bindings/client/wayland"
 )
 
 display, err := wl.Connect("")
@@ -39,7 +39,7 @@ Server (the runtime lives in `bnema.dev/purego-libwayland/server`):
 import (
 	"bnema.dev/purego-libwayland/server"
 
-	"github.com/bnema/go-wayland-bindings/server/wayland"
+	"bnema.dev/go-wayland-bindings/server/wayland"
 )
 
 err := wayland.NewCompositorGlobal(display, 6, func(c server.Client, version, id uint32) {
@@ -67,7 +67,7 @@ references from the vendored protocols (such as `wl_surface`) are resolved
 automatically to the matching `client/<pkg>` or `server/<pkg>` package:
 
 ```sh
-go run github.com/bnema/go-wayland-bindings/cmd/wlbgen \
+go run bnema.dev/go-wayland-bindings/cmd/wlbgen \
     -side server -package mything -out mything_generated.go mything.xml
 ```
 

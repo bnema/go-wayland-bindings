@@ -10,8 +10,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/bnema/go-wayland-bindings/internal/gen/genutil"
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/internal/gen/genutil"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // Options configures Generate.

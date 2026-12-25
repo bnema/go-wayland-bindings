@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // candidate is an upstream XML file that may provide a package.

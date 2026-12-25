@@ -31,9 +31,9 @@ package fullscreenshell
 import (
 	"sync"
 
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // CAPABILITY_ARBITRARY_MODES is the capability arbitrary_modes value.
