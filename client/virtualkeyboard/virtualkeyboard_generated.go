@@ -30,8 +30,8 @@
 package virtualkeyboard
 
 import (
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // ERROR_NO_KEYMAP is the error no_keymap value.

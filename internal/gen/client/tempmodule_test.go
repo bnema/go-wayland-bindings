@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 // repoRoot is the repository root relative to this package.

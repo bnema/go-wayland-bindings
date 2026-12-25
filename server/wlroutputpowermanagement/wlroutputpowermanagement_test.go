@@ -3,7 +3,7 @@ package wlroutputpowermanagement
 import (
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/server/wayland"
+	"bnema.dev/go-wayland-bindings/server/wayland"
 )
 
 func TestImportedInterfaces(t *testing.T) {

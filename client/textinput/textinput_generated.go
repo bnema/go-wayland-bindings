@@ -34,8 +34,8 @@ package textinput
 import (
 	"sync"
 
+	cross_wl_seat "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_seat "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // CHANGE_CAUSE_INPUT_METHOD is the change_cause input_method value.

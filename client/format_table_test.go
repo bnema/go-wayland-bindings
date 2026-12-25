@@ -4,7 +4,7 @@ package client_test
 
 import (
 	"errors"
-	"github.com/bnema/go-wayland-bindings/client/linuxdmabuf"
+	"bnema.dev/go-wayland-bindings/client/linuxdmabuf"
 	"bnema.dev/wlturbo"
 	"golang.org/x/sys/unix"
 	"io"

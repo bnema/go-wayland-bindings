@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 func TestIncludedLGPLLicense(t *testing.T) {
@@ -37,9 +37,9 @@ func TestGeneratedSourceRetainsProtocolLicense(t *testing.T) {
 				t.Fatal(err)
 			}
 			s.CrossPackage = map[string]string{
-				"wl_surface": "github.com/bnema/go-wayland-bindings/client/wayland",
-				"wl_output":  "github.com/bnema/go-wayland-bindings/client/wayland",
-				"xdg_popup":  "github.com/bnema/go-wayland-bindings/client/xdgshell",
+				"wl_surface": "bnema.dev/go-wayland-bindings/client/wayland",
+				"wl_output":  "bnema.dev/go-wayland-bindings/client/wayland",
+				"xdg_popup":  "bnema.dev/go-wayland-bindings/client/xdgshell",
 			}
 			generated, err := s.Generate("wayland")
 			if err != nil {

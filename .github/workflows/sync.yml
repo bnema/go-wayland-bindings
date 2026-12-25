@@ -163,4 +163,4 @@ jobs:
         env:
           TAG: ${{ steps.release.outputs.tag }}
         run: |
-          curl -fsS "https://proxy.golang.org/github.com/bnema/go-wayland-bindings/@v/$TAG.info" || true
+          curl -fsS "https://proxy.golang.org/bnema.dev/go-wayland-bindings/@v/$TAG.info" || true

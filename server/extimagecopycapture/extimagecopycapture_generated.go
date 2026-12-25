@@ -26,10 +26,10 @@
 package extimagecopycapture
 
 import (
+	extimagecapturesource "bnema.dev/go-wayland-bindings/server/extimagecapturesource"
+	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
 	"fmt"
-	extimagecapturesource "github.com/bnema/go-wayland-bindings/server/extimagecapturesource"
-	wayland "github.com/bnema/go-wayland-bindings/server/wayland"
 	"runtime"
 )
 

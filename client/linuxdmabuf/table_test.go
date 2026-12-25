@@ -4,7 +4,7 @@ package linuxdmabuf_test
 
 import (
 	"encoding/binary"
-	"github.com/bnema/go-wayland-bindings/client/linuxdmabuf"
+	"bnema.dev/go-wayland-bindings/client/linuxdmabuf"
 	"testing"
 )
 

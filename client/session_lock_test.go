@@ -8,8 +8,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/client/extsessionlock"
-	"github.com/bnema/go-wayland-bindings/client/wayland"
+	"bnema.dev/go-wayland-bindings/client/extsessionlock"
+	"bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo"
 )
 

@@ -28,8 +28,8 @@
 package contenttype
 
 import (
+	cross_wl_surface "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_surface "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // ERROR_ALREADY_CONSTRUCTED is the error already_constructed value.

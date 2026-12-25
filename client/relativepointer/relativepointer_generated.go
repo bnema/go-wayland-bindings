@@ -30,8 +30,8 @@ package relativepointer
 import (
 	"sync"
 
+	cross_wl_pointer "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_pointer "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // RelativePointerManagerInterface is the protocol interface name.

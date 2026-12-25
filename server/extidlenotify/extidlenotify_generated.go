@@ -26,9 +26,9 @@
 package extidlenotify
 
 import (
+	wayland "bnema.dev/go-wayland-bindings/server/wayland"
 	"bnema.dev/purego-libwayland/server"
 	"fmt"
-	wayland "github.com/bnema/go-wayland-bindings/server/wayland"
 )
 
 var ExtIdleNotifierV1Interface *server.Interface

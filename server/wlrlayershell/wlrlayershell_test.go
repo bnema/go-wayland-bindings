@@ -3,8 +3,8 @@ package wlrlayershell
 import (
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/server/wayland"
-	"github.com/bnema/go-wayland-bindings/server/xdgshell"
+	"bnema.dev/go-wayland-bindings/server/wayland"
+	"bnema.dev/go-wayland-bindings/server/xdgshell"
 )
 
 func TestImportedInterfaces(t *testing.T) {

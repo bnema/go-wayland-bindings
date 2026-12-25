@@ -29,8 +29,8 @@ package wlroutputpowermanagement
 import (
 	"sync"
 
+	cross_wl_output "bnema.dev/go-wayland-bindings/client/wayland"
 	"bnema.dev/wlturbo/wl"
-	cross_wl_output "github.com/bnema/go-wayland-bindings/client/wayland"
 )
 
 // MODE_OFF is the mode off value.

@@ -27,9 +27,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/bnema/go-wayland-bindings/internal/gen/client"
-	"github.com/bnema/go-wayland-bindings/internal/gen/server"
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/internal/gen/client"
+	"bnema.dev/go-wayland-bindings/internal/gen/server"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 const tool = "wlbgen"

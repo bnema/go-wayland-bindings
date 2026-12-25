@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/bnema/go-wayland-bindings/spec"
+	"bnema.dev/go-wayland-bindings/spec"
 )
 
 func TestResolution(t *testing.T) {
@@ -20,7 +20,7 @@ func TestResolution(t *testing.T) {
 	if err := s.ParseXML(p); err != nil {
 		t.Fatal(err)
 	}
-	s.CrossPackage = map[string]string{"wl_surface": "github.com/bnema/go-wayland-bindings/client/wayland", "wl_output": "github.com/bnema/go-wayland-bindings/client/wayland"}
+	s.CrossPackage = map[string]string{"wl_surface": "bnema.dev/go-wayland-bindings/client/wayland", "wl_output": "bnema.dev/go-wayland-bindings/client/wayland"}
 	b, err := s.Generate("fixture")
 	if err != nil {
 		t.Fatal(err)
@@ -66,7 +66,7 @@ func TestExternalChildFactory(t *testing.T) {
 	if err := s.ParseXML(path); err != nil {
 		t.Fatal(err)
 	}
-	s.CrossPackage = map[string]string{"wl_buffer": "github.com/bnema/go-wayland-bindings/client/wayland"}
+	s.CrossPackage = map[string]string{"wl_buffer": "bnema.dev/go-wayland-bindings/client/wayland"}
 	generated, err := s.Generate("ext")
 	if err != nil {
 		t.Fatal(err)
@@ -111,7 +111,7 @@ func TestMappedExtensionCompilesAndDispatchesChild(t *testing.T) {
 	if err := s.ParseXML(path); err != nil {
 		t.Fatal(err)
 	}
-	s.CrossPackage = map[string]string{"wl_buffer": "github.com/bnema/go-wayland-bindings/client/wayland"}
+	s.CrossPackage = map[string]string{"wl_buffer": "bnema.dev/go-wayland-bindings/client/wayland"}
 	generated, err := s.Generate("ext")
 	if err != nil {
 		t.Fatal(err)
@@ -127,7 +127,7 @@ import (
  "os"
  "testing"
  "bnema.dev/wlturbo"
- "github.com/bnema/go-wayland-bindings/client/wayland"
+ "bnema.dev/go-wayland-bindings/client/wayland"
  "golang.org/x/sys/unix"
 )
 func TestTypedChild(t *testing.T) {
